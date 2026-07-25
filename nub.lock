@@ -1,0 +1,86 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      turbo:
+        specifier: 2.10.7-canary.1
+        version: 2.10.7-canary.1
+
+  packages/ui: {}
+
+  packages/web:
+    dependencies:
+      '@repo/ui':
+        specifier: '*'
+        version: link:../ui
+
+packages:
+
+  '@turbo/darwin-64@2.10.7-canary.1':
+    resolution: {integrity: sha512-bIvlx+9th6bUoAz9m26QYQchXvK7MlZ39JBsFKnRO/DV1koEmEm0y7DzUh/HDuUMqjN0dmpJ49FSRYw4EoHvTQ==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@turbo/darwin-arm64@2.10.7-canary.1':
+    resolution: {integrity: sha512-2Htg0kt/YacjcxkqpXzDUuge+MrTMDLnx4yUAgiBolRvCK6YZX46onEpK9JVvLSGKMblqcD5SpNISneoSJjLhQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@turbo/linux-64@2.10.7-canary.1':
+    resolution: {integrity: sha512-Bwjo3uWygRGBhTzBIhX7OWebeRUZM6cLcFMhvE6RM3PNesz5jMGA1/dS9ovPPPqlVXyyxt6qs1m4RHh3pIWk7A==}
+    cpu: [x64]
+    os: [linux]
+
+  '@turbo/linux-arm64@2.10.7-canary.1':
+    resolution: {integrity: sha512-FeSHKUvzC8GUuctZ2UzWvk3ZNeW7bentaw1pRwmWLA0Xaun0fksbNXdccnla+aO84gem8lPjNTt02tSSP42DTA==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@turbo/windows-64@2.10.7-canary.1':
+    resolution: {integrity: sha512-fu0ZG2quRN7hOfnH2Rzo4FJ2/587en0MhWzdFClvce80ThHSTTm3VSI2MB9ZogcIGD7VH4XVEwjdWnYrVHRhFA==}
+    cpu: [x64]
+    os: [win32]
+
+  '@turbo/windows-arm64@2.10.7-canary.1':
+    resolution: {integrity: sha512-XmRI8XQVwqEiii3K+/4mWlO1GhimnH/ZEcYsglzqlS0WFZPl0wQUMZ96JgzZYB17ZfJ7qgFNEVL063ZN1uzCwg==}
+    cpu: [arm64]
+    os: [win32]
+
+  turbo@2.10.7-canary.1:
+    resolution: {integrity: sha512-lV7TOxXFgU63+y+5yY/f2KGbVZ2x+WIjAuhQDMbqFpOCHUE2/cbkESsap/m4/eaw68vwzIXYFY088K7tUTBReQ==}
+    hasBin: true
+
+snapshots:
+
+  '@turbo/darwin-64@2.10.7-canary.1':
+    optional: true
+
+  '@turbo/darwin-arm64@2.10.7-canary.1':
+    optional: true
+
+  '@turbo/linux-64@2.10.7-canary.1':
+    optional: true
+
+  '@turbo/linux-arm64@2.10.7-canary.1':
+    optional: true
+
+  '@turbo/windows-64@2.10.7-canary.1':
+    optional: true
+
+  '@turbo/windows-arm64@2.10.7-canary.1':
+    optional: true
+
+  turbo@2.10.7-canary.1:
+    optionalDependencies:
+      '@turbo/darwin-64': 2.10.7-canary.1
+      '@turbo/darwin-arm64': 2.10.7-canary.1
+      '@turbo/linux-64': 2.10.7-canary.1
+      '@turbo/linux-arm64': 2.10.7-canary.1
+      '@turbo/windows-64': 2.10.7-canary.1
+      '@turbo/windows-arm64': 2.10.7-canary.1
